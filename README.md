@@ -90,7 +90,7 @@ The projects I have spent the most time on are still **private**, so they are no
 
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&theme=github_dark&utc_offset=7" alt="Productive time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&utc_offset=7&bg_color=0D1117&color=9EE64B&area_color=9EE64B&border_color=8E5BC4" alt="Productive time" />
 </a>
 
 <a href="https://github.com/anotheroom1">
