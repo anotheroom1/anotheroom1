@@ -77,9 +77,7 @@ mindset:   "build it, break it, understand it, rebuild it"
 | :--- | :--- | :--- |
 | **[discord-theme](https://github.com/anotheroom1/discord-theme)** | Discord Android theme with `blue` and `gruvbox` variants, colors defined through `semanticColors` in JSON | `JSON` |
 
-The projects I have spent the most time on (a building-materials store + POS
-and a boat scheduling application) are still **private**, so they are not
-available to the public yet.
+The projects I have spent the most time on are still **private**, so they are not available to the public yet.
 
 ---
 
