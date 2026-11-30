@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg?v=mincho2" alt="header" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/header.svg?v=mincho2" alt="header" />
 
 <a href="https://github.com/anotheroom1">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Nerv+Personnel+File+00;Pilot+Anotheroom1;Sync+Ratio+100%25;Sortie+Authorized" alt="Typing SVG" />
@@ -12,7 +12,7 @@
 
 </div>
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg?v=mincho2" alt="section" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/section-01.svg?v=mincho2" alt="section" />
 
 
 ```yaml
@@ -29,7 +29,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 - Goal: understand the whole stack, not just copy-paste it
 - Ask me about anything I am learning, since explaining it is how I learn
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg?v=mincho2" alt="section" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/section-02.svg?v=mincho2" alt="section" />
 
 
 <div align="center">
@@ -49,7 +49,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 </div>
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg?v=mincho2" alt="section" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/section-03.svg?v=mincho2" alt="section" />
 
 <div align="center">
 
@@ -65,7 +65,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 </div>
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho2" alt="section" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/section-04.svg?v=mincho2" alt="section" />
 
 
 | Repo | What it is | Stack |
@@ -74,7 +74,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 The projects I have spent the most time on are still **private**, so they are not available to the public yet.
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-05.svg?v=mincho2" alt="section" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/section-05.svg?v=mincho2" alt="section" />
 
 
 <div align="center">
@@ -90,4 +90,4 @@ The projects I have spent the most time on are still **private**, so they are no
 
 </div>
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/footer.svg?v=mincho2" alt="footer" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@e6cb1944651e5f7305ddaa3c6cf419002a35bff8/assets/footer.svg?v=mincho2" alt="footer" />
