@@ -37,6 +37,7 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@070b7a2/assets/section-02.svg" alt="section" />
 </a>
 
+<br>
 
 <div align="center">
 
