@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg" alt="header" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/header.svg" alt="header" />
 </a>
 
 <a href="https://github.com/anotheroom1">
@@ -15,7 +15,7 @@
 </div>
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg" alt="section" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-01.svg" alt="section" />
 </a>
 
 
@@ -34,7 +34,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 - Ask me about anything I am learning, since explaining it is how I learn
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg" alt="section" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-02.svg" alt="section" />
 </a>
 
 
@@ -56,7 +56,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 </div>
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg" alt="section" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-03.svg" alt="section" />
 </a>
 
 <div align="center">
@@ -82,7 +82,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 </div>
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg" alt="section" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-04.svg" alt="section" />
 </a>
 
 
@@ -93,5 +93,5 @@ mindset:     "build it, break it, understand it, rebuild it"
 The projects I have spent the most time on are still **private**, so they are not available to the public yet.
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/footer.svg" alt="footer" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/footer.svg" alt="footer" />
 </a>
