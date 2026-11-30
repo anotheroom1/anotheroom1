@@ -14,7 +14,6 @@
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg?v=mincho" alt="section" />
 
-## Pilot Data
 
 ```yaml
 designation: ANOTHEROOM1
@@ -32,7 +31,6 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg?v=mincho" alt="section" />
 
-## Armament
 
 <div align="center">
 
@@ -53,11 +51,10 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg?v=mincho" alt="section" />
 
-## Sync Ratio
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=9EE64B&icon_color=9EE64B&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=A06EE1&icon_color=6EE7A8&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
 
 <br/><br/>
 
@@ -71,7 +68,6 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho" alt="section" />
 
-## Sortie Log
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
@@ -81,7 +77,6 @@ The projects I have spent the most time on are still **private**, so they are no
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-05.svg?v=mincho" alt="section" />
 
-## Communication
 
 <div align="center">
 
@@ -89,10 +84,6 @@ The projects I have spent the most time on are still **private**, so they are no
   <img src="https://img.shields.io/badge/GITHUB-ANOTHEROOM1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<!-- Uncomment and replace the values below when available
-<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
--->
 
 </div>
 
