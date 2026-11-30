@@ -62,9 +62,11 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anotheroom1&theme=github_dark" alt="Contribution summary" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anotheroom1&theme=github_dark" alt="Top languages" />
 
 </div>
+
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-06.svg?v=mincho" alt="section" />
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho" alt="section" />
 
