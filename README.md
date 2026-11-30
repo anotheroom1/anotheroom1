@@ -34,7 +34,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 - Ask me about anything I am learning, since explaining it is how I learn
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@58a7159/assets/section-02.svg" alt="section" />
+  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@41c050c/assets/section-02.svg" alt="section" />
 </a>
 
 
