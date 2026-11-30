@@ -89,18 +89,9 @@ The projects I have spent the most time on are still **private**, so they are no
 </a>
 
 
-<div align="center">
-
 <a href="https://github.com/anotheroom1">
-  <img src="https://img.shields.io/badge/GitHub-anotheroom1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&theme=github_dark&utc_offset=7" alt="Productive time" />
 </a>
-
-<!-- Uncomment and replace the values below when available
-<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
--->
-
-</div>
 
 <a href="https://github.com/anotheroom1">
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/footer.svg" alt="footer" />
