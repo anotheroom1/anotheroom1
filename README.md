@@ -22,7 +22,7 @@
 ```yaml
 designation: anotheroom1
 role:        student // self-taught dev
-focus:       Web developing with PHP and MySQL
+focus:       developing web with PHP and MySQL
 currently:   building store/POS with team
 learning:    [HTML, CSS, JavaScript, PHP, SQL, C]
 mindset:     "build it, break it, understand it, rebuild it"
