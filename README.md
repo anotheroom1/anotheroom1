@@ -10,6 +10,7 @@
 
 <br/>
 
+<a href="https://github.com/anotheroom1">
 <img src="https://count.getloli.com/@anotheroom1?theme=eva&padding=9&offset=0&align=top&scale=1.0&pixelated=1&darkmode=auto" alt="visitor counter" />
 
 </div>
@@ -37,7 +38,7 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@070b7a2/assets/section-02.svg" alt="section" />
 </a>
 
-<br/>
+<br/><br/>
 
 <div align="center">
 
