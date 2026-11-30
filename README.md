@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Nerv+Personnel+File+00;Pilot+Anotheroom1;Sync+Ratio+100%25;Sortie+Authorized" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Zen+Old+Mincho&weight=700&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Third%20Impact%20Initiator;%E8%B5%B7%E5%8B%95%EF%BC%81;%E6%9C%80%E4%BD%8E%E3%81%A0%E3%80%81%E4%BF%BA%E3%81%A7" alt="Typing SVG" />
 </a>
 
 <br/>
