@@ -85,9 +85,6 @@ mindset:   "build it, break it, understand it, rebuild it"
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
 | **[discord-theme](https://github.com/anotheroom1/discord-theme)** | Discord Android theme with `blue` and `gruvbox` variants, colors defined through `semanticColors` in JSON | `JSON` |
-| **[Saku-Siswa](https://github.com/anotheroom1/Saku-Siswa)** | **Fork** of a Laravel application (not my code), used to study Laravel project structure | `PHP` `Blade` |
-
-> `iot-project` and `ntar-diganti` are still empty placeholders.
 
 The projects I have spent the most time on (a building-materials store + POS
 and a boat scheduling application) are still **private**, so they are not
