@@ -47,7 +47,7 @@ mindset:   "build it, break it, understand it, rebuild it"
 <br/>
 <img src="https://img.shields.io/badge/PHP-65%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 <img src="https://img.shields.io/badge/MySQL-55%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C-20%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/C-5%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
 
 </div>
 
