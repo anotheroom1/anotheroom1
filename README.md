@@ -77,21 +77,16 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-04.svg" alt="section" />
 </a>
 
+<a href="https://github.com/anotheroom1">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&utc_offset=7&bg_color=0D1117&color=9EE64B&area_color=9EE64B&border_color=8E5BC4" alt="Productive time" />
+</a>
+
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
 | **[discord-theme](https://github.com/anotheroom1/discord-theme)** | Discord Android theme with `blue` and `gruvbox` variants, colors defined through `semanticColors` in JSON | `JSON` |
 
 The projects I have spent the most time on are still **private**, so they are not available to the public yet.
-
-<a href="https://github.com/anotheroom1">
-  <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/section-05.svg" alt="section" />
-</a>
-
-
-<a href="https://github.com/anotheroom1">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&utc_offset=7&bg_color=0D1117&color=9EE64B&area_color=9EE64B&border_color=8E5BC4" alt="Productive time" />
-</a>
 
 <a href="https://github.com/anotheroom1">
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/footer.svg" alt="footer" />
