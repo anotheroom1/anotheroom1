@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A06EE1,100:6EE7A8&height=200&section=header&text=anotheroom1&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=a%20human%20who%20keeps%20breaking%20things%20until%20they%20work&descAlignY=58&descSize=16" alt="header" />
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg?v=mincho" alt="header" />
 
 <a href="https://github.com/anotheroom1">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A06EE1&center=true&vCenter=true&width=620&lines=Building+a+building-materials+store;PHP+native+%2B+MySQLi+%2B+Bootstrap;Learning+HTML%2C+CSS%2C+JS%2C+SQL%2C+C;Ship+it%2C+break+it%2C+understand+it" alt="Typing SVG" />
