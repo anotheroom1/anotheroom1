@@ -90,5 +90,9 @@ mindset:     "build it, break it, understand it, rebuild it"
 The projects I have spent the most time on are still **private**, so they are not available to the public yet.
 
 <a href="https://github.com/anotheroom1">
+  <img src="https://ghchart.rshah.org/9EE64B/anotheroom1" alt="Contribution graph" />
+</a>
+
+<a href="https://github.com/anotheroom1">
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@b925084/assets/footer.svg" alt="footer" />
 </a>
