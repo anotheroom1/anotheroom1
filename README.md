@@ -38,11 +38,11 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@070b7a2/assets/section-02.svg" alt="section" />
 </a>
 
-<br/><br>
+<br>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim,linux&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,c,git,github,neovim,linux&theme=dark" alt="skills" />
 
 <br></br>
 
