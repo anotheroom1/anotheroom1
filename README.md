@@ -3,7 +3,7 @@
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg?v=mincho" alt="header" />
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=NERV+PERSONNEL+FILE+01;PILOT+ANOTHEROOM1;SYNC+RATIO+100%;SORTIE+AUTHORIZED" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Nerv+Personnel+File+01;Pilot+Anotheroom1;Sync+Ratio+100%25;Sortie+Authorized" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,23 +14,25 @@
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg?v=mincho" alt="section" />
 
+## Pilot Data
 
 ```yaml
-designation: ANOTHEROOM1
-role:        STUDENT // SELF-TAUGHT DEV
-focus:       PHP NATIVE + MYSQLI // CRUD TO FULL APPS
-currently:   BUILDING STORE/POS WITH TEAM
-learning:    [HTML, CSS, JAVASCRIPT, PHP, SQL, C]
-mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
+designation: anotheroom1
+role:        student // self-taught dev
+focus:       PHP native + MySQLi // CRUD to full apps
+currently:   building store/POS with team
+learning:    [HTML, CSS, JavaScript, PHP, SQL, C]
+mindset:     "build it, break it, understand it, rebuild it"
 ```
 
-- CURRENTLY WORKING ON REAL PHP + MYSQL STORE/POS PROJECT WITH A TEAM
-- LEARNING HTML, CSS, PHP, SQL, C, AND JAVASCRIPT
-- GOAL: UNDERSTAND THE WHOLE STACK, NOT JUST COPY-PASTE IT
-- ASK ME ABOUT ANYTHING I AM LEARNING, SINCE EXPLAINING IT IS HOW I LEARN
+- Currently working on real PHP + MySQL store/POS project with a team
+- Learning HTML, CSS, PHP, SQL, C, and JavaScript
+- Goal: understand the whole stack, not just copy-paste it
+- Ask me about anything I am learning, since explaining it is how I learn
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg?v=mincho" alt="section" />
 
+## Armament
 
 <div align="center">
 
@@ -51,6 +53,7 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg?v=mincho" alt="section" />
 
+## Sync Ratio
 
 <div align="center">
 
@@ -70,6 +73,7 @@ mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho" alt="section" />
 
+## Sortie Log
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
@@ -79,13 +83,18 @@ The projects I have spent the most time on are still **private**, so they are no
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-05.svg?v=mincho" alt="section" />
 
+## Communication
 
 <div align="center">
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://img.shields.io/badge/GITHUB-ANOTHEROOM1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-anotheroom1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
+<!-- Uncomment and replace the values below when available
+<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+-->
 
 </div>
 
