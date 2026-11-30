@@ -57,25 +57,16 @@ mindset:   "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=A06EE1&icon_color=6EE7A8&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anotheroom1&layout=compact&langs_count=8&hide_border=true&title_color=A06EE1&text_color=c9d1d9&bg_color=0D1117" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=A06EE1&icon_color=6EE7A8&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=anotheroom1&hide_border=true&background=0D1117&ring=A06EE1&fire=6EE7A8&currStreakLabel=A06EE1&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anotheroom1&bg_color=0D1117&color=A06EE1&line=6EE7A8&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anotheroom1&theme=github_dark" alt="Contribution summary" width="100%" />
 
-</div>
-
----
-
-## Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anotheroom1&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
 </div>
 
 ---
