@@ -44,7 +44,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,c,git,github,neovim,linux&theme=dark" alt="skills" />
 
-<br></br>
+<br>
 
 <img src="https://img.shields.io/badge/HTML-70%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-60%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
