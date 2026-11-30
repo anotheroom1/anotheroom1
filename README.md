@@ -3,7 +3,7 @@
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg?v=mincho" alt="header" />
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Nerv+Personnel+File+01;Pilot+Anotheroom1;Sync+Ratio+100%25;Sortie+Authorized" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=Nerv+Personnel+File+00;Pilot+Anotheroom1;Sync+Ratio+100%25;Sortie+Authorized" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,7 +14,6 @@
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg?v=mincho" alt="section" />
 
-## Pilot Data
 
 ```yaml
 designation: anotheroom1
@@ -32,13 +31,10 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg?v=mincho" alt="section" />
 
-## Armament
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim&theme=dark" alt="skills" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim,linux,kitty&theme=dark" alt="skills" />
 
 <!-- Level badges: adjust the percentages to match your progress -->
 <img src="https://img.shields.io/badge/HTML-70%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
@@ -53,7 +49,6 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg?v=mincho" alt="section" />
 
-## Sync Ratio
 
 <div align="center">
 
@@ -69,11 +64,8 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 </div>
 
-<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-06.svg?v=mincho" alt="section" />
-
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho" alt="section" />
 
-## Sortie Log
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
@@ -83,7 +75,6 @@ The projects I have spent the most time on are still **private**, so they are no
 
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-05.svg?v=mincho" alt="section" />
 
-## Communication
 
 <div align="center">
 
