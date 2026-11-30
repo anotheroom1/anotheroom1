@@ -3,7 +3,7 @@
 <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/header.svg?v=mincho" alt="header" />
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A06EE1&center=true&vCenter=true&width=620&lines=Building+a+building-materials+store;PHP+native+%2B+MySQLi+%2B+Bootstrap;Learning+HTML%2C+CSS%2C+JS%2C+SQL%2C+C;Ship+it%2C+break+it%2C+understand+it" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=9EE64B&background=07040C&center=true&vCenter=true&width=620&lines=NERV+PERSONNEL+FILE+01;PILOT+ANOTHEROOM1;SYNC+RATIO+100%;SORTIE+AUTHORIZED" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -12,31 +12,31 @@
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-01.svg?v=mincho" alt="section" />
 
-## About me
+## Pilot Data
 
 ```yaml
-name:      anotheroom
-role:      student / self-taught dev
-focus:     PHP native + MySQLi, from CRUD to full apps
-currently: building a website with a team
-learning:  [HTML, CSS, JavaScript, PHP, SQL, C]
-mindset:   "build it, break it, understand it, rebuild it"
+designation: ANOTHEROOM1
+role:        STUDENT // SELF-TAUGHT DEV
+focus:       PHP NATIVE + MYSQLI // CRUD TO FULL APPS
+currently:   BUILDING STORE/POS WITH TEAM
+learning:    [HTML, CSS, JAVASCRIPT, PHP, SQL, C]
+mindset:     "BUILD IT, BREAK IT, UNDERSTAND IT, REBUILD IT"
 ```
 
-- Currently working on a real PHP + MySQL store/POS project with a team
-- Learning HTML, CSS, PHP, SQL, C, and JS
-- Goal: understand the whole stack, not just copy-paste it
-- Ask me about anything I am learning, since explaining it is how I learn
+- CURRENTLY WORKING ON REAL PHP + MYSQL STORE/POS PROJECT WITH A TEAM
+- LEARNING HTML, CSS, PHP, SQL, C, AND JAVASCRIPT
+- GOAL: UNDERSTAND THE WHOLE STACK, NOT JUST COPY-PASTE IT
+- ASK ME ABOUT ANYTHING I AM LEARNING, SINCE EXPLAINING IT IS HOW I LEARN
 
----
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-02.svg?v=mincho" alt="section" />
 
-## Tech I'm learning
+## Armament
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,bootstrap,c,git,github,githubactions,vscode&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim&theme=dark" alt="skills" />
 
 <br/><br/>
 
@@ -51,17 +51,17 @@ mindset:   "build it, break it, understand it, rebuild it"
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-03.svg?v=mincho" alt="section" />
 
-## GitHub Stats
+## Sync Ratio
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=A06EE1&icon_color=6EE7A8&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=9EE64B&icon_color=9EE64B&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=anotheroom1&hide_border=true&background=0D1117&ring=A06EE1&fire=6EE7A8&currStreakLabel=A06EE1&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=anotheroom1&hide_border=true&background=0D1117&ring=9EE64B&fire=9EE64B&currStreakLabel=9EE64B&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 
 <br/><br/>
 
@@ -69,9 +69,9 @@ mindset:   "build it, break it, understand it, rebuild it"
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-04.svg?v=mincho" alt="section" />
 
-## Public repos
+## Sortie Log
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
@@ -79,27 +79,21 @@ mindset:   "build it, break it, understand it, rebuild it"
 
 The projects I have spent the most time on are still **private**, so they are not available to the public yet.
 
----
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/section-05.svg?v=mincho" alt="section" />
 
-## Connect
+## Communication
 
 <div align="center">
 
 <a href="https://github.com/anotheroom1">
-  <img src="https://img.shields.io/badge/GitHub-anotheroom1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-ANOTHEROOM1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <!-- Uncomment and replace the values below when available
-<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 -->
 
 </div>
 
-<div align="center">
-
-<sub>Learning is not about memorizing syntax. It is about building something from scratch.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7A8,100:A06EE1&height=120&section=footer" alt="footer" width="100%" />
-
-</div>
+<img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@main/assets/footer.svg?v=mincho" alt="footer" />
