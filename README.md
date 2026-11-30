@@ -34,7 +34,9 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim,linux,kitty&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,c,git,github,githubactions,neovim,linux&theme=dark" alt="skills" />
+
+<br></br>
 
 <!-- Level badges: adjust the percentages to match your progress -->
 <img src="https://img.shields.io/badge/HTML-70%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
