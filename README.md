@@ -45,7 +45,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 - languages:
 <img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-<br></br>
+<br>
 
 - familiar languages: 
 <img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
