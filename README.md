@@ -87,11 +87,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anotheroom1&theme=github_dark" alt="Top languages" />
-
-<a href="https://github.com/anotheroom1">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&utc_offset=7&bg_color=0D1117&color=9EE64B&area_color=9EE64B&border_color=8E5BC4" alt="Productive time" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anotheroom1&theme=github_dark" alt="Top languages" /> <a href="https://github.com/anotheroom1"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&theme=github_dark" alt="Productive time" /></a>
 
 <br/>
 
