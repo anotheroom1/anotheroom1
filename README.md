@@ -42,11 +42,14 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-- languages: <img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
+- languages:
+<img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-- familiar languages: <img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
+- familiar languages: 
+<img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
 
-- tools: <img src="https://skillicons.dev/icons?i=neovim,github,git,linux&theme=dark" alt="tools" />
+- tools: 
+<img src="https://skillicons.dev/icons?i=neovim,github,git,linux&theme=dark" alt="tools" />
 
 </div>
 
