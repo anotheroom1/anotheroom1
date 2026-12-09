@@ -42,19 +42,9 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-<sub><code>[&gt; 🍁 -&gt; languages &lt;- 🍁 &lt;]</code></sub>
-
 <img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-<br/>
-
-<sub><code>&gt; languages : familiar &lt;</code></sub>
-
 <img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
-
-<br/>
-
-<sub><code>[ ~ 🍁 &gt; tools &lt; 🍁 ~ ]</code></sub>
 
 <img src="https://skillicons.dev/icons?i=neovim,github,git,discord&theme=dark" alt="tools" />
 
