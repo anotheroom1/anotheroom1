@@ -42,17 +42,21 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c,git,github,neovim,linux&theme=dark" alt="skills" />
+<sub><code>[&gt; 🍁 -&gt; languages &lt;- 🍁 &lt;]</code></sub>
 
-<br>
+<img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-<img src="https://img.shields.io/badge/HTML-70%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-60%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-45%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
 <br/>
-<img src="https://img.shields.io/badge/PHP-65%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/MySQL-55%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C-5%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+
+<sub><code>&gt; languages : familiar &lt;</code></sub>
+
+<img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
+
+<br/>
+
+<sub><code>[ ~ 🍁 &gt; tools &lt; 🍁 ~ ]</code></sub>
+
+<img src="https://skillicons.dev/icons?i=neovim,github,git,discord&theme=dark" alt="tools" />
 
 </div>
 
