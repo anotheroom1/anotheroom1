@@ -44,22 +44,22 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 **Proficient**
 
-<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-PHP_27,161_LOC-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
-<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-MySQL_2,640_LOC-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-JavaScript_12,859_LOC-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-HTML5_2,570_LOC-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-CSS3_12,197_LOC-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-PHP_46.64%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-MySQL_4.53%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-JavaScript_22.08%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-HTML5_4.41%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-CSS3_20.94%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
 
 **Familiar**
 
-<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Lua_348_LOC-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" /></a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-C%23_223_LOC-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
-<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Python_171_LOC-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Lua_0.60%25-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" /></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-C%23_0.38%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
+<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Python_0.29%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
 
 **Currently Learning**
 
-<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-C_51_LOC-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /></a>
-<a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Rust_18_LOC-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
+<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-C_0.09%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /></a>
+<a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Rust_0.03%25-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
 
 **Tools**
 
