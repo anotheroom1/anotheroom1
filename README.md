@@ -38,14 +38,13 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://cdn.jsdelivr.net/gh/anotheroom1/anotheroom1@070b7a2/assets/section-02.svg" alt="section" />
 </a>
 
-<br><br/>
 
 <div align="left">
 
 - languages:
 <img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-<br>
+<br></br>
 
 - familiar languages: 
 <img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
