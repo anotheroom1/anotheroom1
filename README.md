@@ -42,34 +42,37 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="left">
 
-- languages:
+**Proficient**
 
-  <a href="https://www.php.net/manual/en/"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /></a> <img src="https://img.shields.io/badge/PHP-80%25-777BB4?style=flat-square" alt="PHP 80%" />
-  <a href="https://dev.mysql.com/doc/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /></a> <img src="https://img.shields.io/badge/MySQL-70%25-4479A1?style=flat-square" alt="MySQL 70%" />
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a> <img src="https://img.shields.io/badge/JavaScript-65%25-F7DF1E?style=flat-square" alt="JavaScript 65%" />
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a> <img src="https://img.shields.io/badge/HTML-65%25-E34F26?style=flat-square" alt="HTML 65%" />
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a> <img src="https://img.shields.io/badge/CSS-60%25-1572B6?style=flat-square" alt="CSS 60%" />
+<a href="https://www.php.net/manual/en/"><img src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+<a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
 
-- familiar languages:
+**Familiar**
 
-  <a href="https://www.lua.org/manual/5.4/"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a> <img src="https://img.shields.io/badge/Lua-30%25-2C2D72?style=flat-square" alt="Lua 30%" />
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a> <img src="https://img.shields.io/badge/C%23-20%25-239120?style=flat-square" alt="C# 20%" />
-  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a> <img src="https://img.shields.io/badge/Python-20%25-3776AB?style=flat-square" alt="Python 20%" />
-  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" /></a> <img src="https://img.shields.io/badge/C-15%25-A8B9CC?style=flat-square" alt="C 15%" />
-  <a href="https://doc.rust-lang.org/book/"><img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" /></a> <img src="https://img.shields.io/badge/Rust-5%25-000000?style=flat-square" alt="Rust 5%" />
+<a href="https://www.lua.org/manual/5.4/"><img src="https://img.shields.io/badge/-Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" /></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
+<a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
 
-- tools:
+**Currently Learning**
 
-  <a href="https://neovim.io/doc/"><img src="https://skillicons.dev/icons?i=neovim&theme=dark" alt="Neovim" /></a>
-  <a href="https://git-scm.com/doc"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
-  <a href="https://docs.github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://docs.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
-  <a href="https://nodejs.org/docs/latest/api/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
-  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></a>
-  <a href="https://vite.dev/guide/"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" /></a>
-  <a href="https://tailwindcss.com/docs"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
-  <a href="https://docs.unity3d.com/Manual/index.html"><img src="https://skillicons.dev/icons?i=unity&theme=dark" alt="Unity" /></a>
-  <a href="https://discord.com/developers/docs"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" /></a>
+<a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /></a>
+<a href="https://doc.rust-lang.org/book/"><img src="https://img.shields.io/badge/-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
+
+**Tools**
+
+<a href="https://neovim.io/doc/"><img src="https://img.shields.io/badge/-Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" /></a>
+<a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://docs.github.com/"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://docs.kernel.org/"><img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /></a>
+<a href="https://nodejs.org/docs/latest/api/"><img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /></a>
+<a href="https://vite.dev/guide/"><img src="https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
+<a href="https://tailwindcss.com/docs"><img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+<a href="https://docs.unity3d.com/Manual/index.html"><img src="https://img.shields.io/badge/-Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /></a>
+<a href="https://discord.com/developers/docs"><img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 </div>
 
