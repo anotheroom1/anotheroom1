@@ -40,7 +40,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <br><br/>
 
-<div align="center">
+<div align="left">
 
 - languages:
 <img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
