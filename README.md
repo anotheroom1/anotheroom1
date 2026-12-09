@@ -12,6 +12,7 @@
 
 <a href="https://github.com/anotheroom1">
 <img src="https://count.getloli.com/@anotheroom1?theme=eva&padding=9&offset=0&align=top&scale=1.0&pixelated=1&darkmode=auto" alt="visitor counter" />
+</a>
 
 </div>
 
@@ -42,17 +43,33 @@ mindset:     "build it, break it, understand it, rebuild it"
 <div align="left">
 
 - languages:
-<img src="https://skillicons.dev/icons?i=js,ts,rust,python,php,swift&theme=dark" alt="languages" />
 
-<br></br>
+  <a href="https://www.php.net/manual/en/"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /></a> <img src="https://img.shields.io/badge/PHP-80%25-777BB4?style=flat-square" alt="PHP 80%" />
+  <a href="https://dev.mysql.com/doc/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /></a> <img src="https://img.shields.io/badge/MySQL-70%25-4479A1?style=flat-square" alt="MySQL 70%" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a> <img src="https://img.shields.io/badge/JavaScript-65%25-F7DF1E?style=flat-square" alt="JavaScript 65%" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a> <img src="https://img.shields.io/badge/HTML-65%25-E34F26?style=flat-square" alt="HTML 65%" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a> <img src="https://img.shields.io/badge/CSS-60%25-1572B6?style=flat-square" alt="CSS 60%" />
 
-- familiar languages: 
-<img src="https://skillicons.dev/icons?i=cpp,cs,kotlin,go,html,css&theme=dark" alt="familiar languages" />
+- familiar languages:
 
-<br></br>
+  <a href="https://www.lua.org/manual/5.4/"><img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" /></a> <img src="https://img.shields.io/badge/Lua-30%25-2C2D72?style=flat-square" alt="Lua 30%" />
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a> <img src="https://img.shields.io/badge/C%23-20%25-239120?style=flat-square" alt="C# 20%" />
+  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a> <img src="https://img.shields.io/badge/Python-20%25-3776AB?style=flat-square" alt="Python 20%" />
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" /></a> <img src="https://img.shields.io/badge/C-15%25-A8B9CC?style=flat-square" alt="C 15%" />
+  <a href="https://doc.rust-lang.org/book/"><img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" /></a> <img src="https://img.shields.io/badge/Rust-5%25-000000?style=flat-square" alt="Rust 5%" />
 
-- tools: 
-<img src="https://skillicons.dev/icons?i=neovim,github,git,linux&theme=dark" alt="tools" />
+- tools:
+
+  <a href="https://neovim.io/doc/"><img src="https://skillicons.dev/icons?i=neovim&theme=dark" alt="Neovim" /></a>
+  <a href="https://git-scm.com/doc"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
+  <a href="https://docs.github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+  <a href="https://docs.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
+  <a href="https://nodejs.org/docs/latest/api/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></a>
+  <a href="https://vite.dev/guide/"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" /></a>
+  <a href="https://tailwindcss.com/docs"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
+  <a href="https://docs.unity3d.com/Manual/index.html"><img src="https://skillicons.dev/icons?i=unity&theme=dark" alt="Unity" /></a>
+  <a href="https://discord.com/developers/docs"><img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" /></a>
 
 </div>
 
@@ -76,7 +93,7 @@ mindset:     "build it, break it, understand it, rebuild it"
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anotheroom1&utc_offset=7&bg_color=0D1117&color=9EE64B&area_color=9EE64B&border_color=8E5BC4" alt="Productive time" />
 </a>
 
-<br></br>
+<br/>
 
 <a href="https://github.com/anotheroom1">
   <img src="https://ghchart.rshah.org/9EE64B/anotheroom1" alt="Contribution graph" />
