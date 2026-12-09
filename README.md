@@ -79,7 +79,7 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anotheroom1&show_icons=true&include_all_commits=true&hide_border=true&title_color=A06EE1&icon_color=6EE7A8&text_color=c9d1d9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anotheroom1&theme=github_dark" alt="GitHub stats" />
 
 <br/><br/>
 
