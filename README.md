@@ -44,21 +44,24 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 **Proficient**
 
-<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PHP-46.64_%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 46.64%" /></a>
-<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/MySQL-4.53_%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 4.53%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/JavaScript-22.08_%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 22.08%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-4.41_%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 4.41%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-20.94_%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 20.94%" /></a>
+<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PHP-36.94_%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 36.94%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/JavaScript-27.36_%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 27.36%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-20.68_%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 20.68%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-4.30_%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 4.30%" /></a>
+<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/MySQL-4.17_%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 4.17%" /></a>
 
 **Familiar**
 
-<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Lua-0.60_%25-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua 0.60%" /></a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-0.38_%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C# 0.38%" /></a>
-<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-0.29_%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 0.29%" /></a>
+<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-3.68_%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.68%" /></a>
+<a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/TypeScript-0.91_%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 0.91%" /></a>
+<a href="https://svelte.dev/docs/svelte/overview" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Svelte-0.74_%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte 0.74%" /></a>
+<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Lua-0.55_%25-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua 0.55%" /></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-0.35_%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C# 0.35%" /></a>
+<a href="https://docs.astro.build/en/getting-started/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Astro-0.21_%25-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro 0.21%" /></a>
 
 **Currently Learning**
 
-<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C-0.09_%25-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C 0.09%" /></a>
+<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C-0.08_%25-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C 0.08%" /></a>
 <a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Rust-0.03_%25-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust 0.03%" /></a>
 
 **Tools**
@@ -68,6 +71,10 @@ mindset:     "build it, break it, understand it, rebuild it"
 <a href="https://docs.github.com/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://docs.kernel.org/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /></a>
 <a href="https://nodejs.org/docs/latest/api/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+<a href="https://nextjs.org/docs" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
+<a href="https://react.dev/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /></a>
+<a href="https://tailwindcss.com/docs" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+<a href="https://flask.palletsprojects.com/en/stable/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" /></a>
 <a href="https://docs.unity3d.com/Manual/index.html" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /></a>
 <a href="https://discord.com/developers/docs" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
