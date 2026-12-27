@@ -44,25 +44,25 @@ mindset:     "build it, break it, understand it, rebuild it"
 
 **Proficient**
 
-<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PHP-80_%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 80%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/JavaScript-65_%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 65%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-60_%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 60%" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-65_%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 65%" /></a>
-<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/MySQL-70_%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 70%" /></a>
+<a href="https://www.php.net/manual/en/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PHP-91.57_%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 91.57%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/JavaScript-86.52_%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 86.52%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-79.44_%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 79.44%" /></a>
+<a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/MySQL-63.92_%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 63.92%" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-59.68_%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 59.68%" /></a>
 
 **Familiar**
 
-<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-45_%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 45%" /></a>
-<a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/TypeScript-35_%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 35%" /></a>
-<a href="https://svelte.dev/docs/svelte/overview" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Svelte-25_%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte 25%" /></a>
-<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Lua-30_%25-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua 30%" /></a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-20_%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C# 20%" /></a>
-<a href="https://docs.astro.build/en/getting-started/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Astro-25_%25-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro 25%" /></a>
+<a href="https://docs.python.org/3/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-48.74_%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 48.74%" /></a>
+<a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/TypeScript-38.34_%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 38.34%" /></a>
+<a href="https://www.lua.org/manual/5.4/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Lua-33.91_%25-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua 33.91%" /></a>
+<a href="https://svelte.dev/docs/svelte/overview" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Svelte-30.59_%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte 30.59%" /></a>
+<a href="https://docs.astro.build/en/getting-started/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Astro-28.27_%25-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro 28.27%" /></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-27.30_%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C# 27.30%" /></a>
 
 **Currently Learning**
 
-<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C-15_%25-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C 15%" /></a>
-<a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Rust-5_%25-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust 5%" /></a>
+<a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C-18.76_%25-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C 18.76%" /></a>
+<a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Rust-15.60_%25-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust 15.60%" /></a>
 
 **Tools**
 
