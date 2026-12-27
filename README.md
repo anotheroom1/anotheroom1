@@ -62,7 +62,6 @@ mindset:     "build it, break it, understand it, rebuild it"
 **Currently Learning**
 
 <a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C-18.76_%25-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C 18.76%" /></a>
-<a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Rust-15.60_%25-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust 15.60%" /></a>
 
 **Tools**
 
